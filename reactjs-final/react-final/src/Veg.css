@@ -1,0 +1,77 @@
+/* Scoped to veg-page, do NOT set body background here */
+.veg-page {
+  box-sizing: border-box;
+}
+
+/* Section title */
+.veg-page .section-title {
+  font-size: 1.8rem;
+  margin: 20px 0;
+  text-align: center;
+  color: #2e7d32;
+}
+
+/* Product grid (responsive) */
+.veg-page .product-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  align-items: start;
+}
+
+/* Card */
+.veg-page .product-item {
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  padding: 16px;
+  text-align: center;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.veg-page .product-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+/* Image */
+.veg-page .product-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Content */
+.veg-page .product-name {
+  font-weight: 700;
+  color: #1b5e20;
+  font-size: 1.15rem;
+}
+.veg-page .product-price {
+  color: #388e3c;
+  font-weight: 600;
+}
+
+/* Button */
+.veg-page .add-to-cart-button {
+  margin-top: auto;
+  background: linear-gradient(90deg,#53ad4e 0%,#8ee483 100%);
+  color: #fff;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.veg-page .add-to-cart-button:hover { transform: translateY(-2px); }

@@ -1,0 +1,144 @@
+.cart-container {
+  padding: 20px;
+}
+
+.cart-title {
+  font-size: 1.9rem;
+  text-align: center;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #2ecc40, #53ad4e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.empty-cart {
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 20px 0;
+  color: #555;
+}
+
+.cart-items {
+  margin: 25px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  justify-content: center;
+}
+
+.cart-item {
+  background: #fff;
+  border: 2px solid #b5dfb9;
+  padding: 18px;
+  border-radius: 13px;
+  box-shadow: 0 6px 14px rgba(52, 150, 95, 0.07);
+  min-width: 240px;
+  max-width: 340px;
+}
+
+.item-name {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #214d31;
+}
+
+.item-controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.item-controls button {
+  flex: 1;
+  min-width: 80px;
+  padding: 8px 12px;
+  background: linear-gradient(90deg, #53ad4e 0%, #8ee483 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.item-controls button:hover {
+  background: #377d32;
+  transform: scale(1.05);
+}
+
+.remove-btn {
+  background: #d9534f !important;
+}
+.remove-btn:hover {
+  background: #b52b27 !important;
+}
+
+.totals {
+  margin-top: 25px;
+  padding: 25px;
+  background: rgba(215, 255, 223, 0.78);
+  border-radius: 13px;
+  box-shadow: 0 2px 8px rgba(43, 125, 80, 0.09);
+  color: #1c3b20;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.discount-buttons {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+.discount-buttons button {
+  flex: 1;
+  min-width: 120px;
+}
+
+.coupon-section {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+.coupon-section input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 2px solid #95d17b;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+.coupon-section button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #53ad4e;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.coupon-section button:hover {
+  background: #377d32;
+}
+
+.complete-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: linear-gradient(90deg, #2ecc40, #53ad4e);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.complete-btn:hover {
+  background: linear-gradient(90deg, #27ae3b, #43a94d);
+  transform: scale(1.03);
+}
