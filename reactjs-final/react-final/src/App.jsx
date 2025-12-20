@@ -36,7 +36,8 @@ function App() {
             <button onClick={() => setIsModalOpen(true)}>Login</button> {/* Opens Modal */}
           </nav>
 
-          <Routes>
+          <div className="container">
+            <Routes>
             <Route path="/Home" element={<Home />} />
             <Route path="/Veg" element={<Veg />} />
             <Route path="/NonVeg" element={<NonVeg />} />
@@ -45,6 +46,9 @@ function App() {
             <Route path="/ContactUs" element={<ContactUs />} />
             <Route path="/AboutUs" element={<AboutUs />} />
           </Routes>
+
+          </div>
+          
         </BrowserRouter>
 
         {/* Login Modal */}

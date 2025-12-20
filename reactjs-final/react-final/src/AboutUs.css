@@ -1,0 +1,44 @@
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.about-hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.about-hero p {
+  font-size: 1.05rem;
+  color: #555;
+}
+
+.about-section {
+  margin-top: 30px;
+}
+
+.about-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+  color: #42912d;
+}
+
+.about-section p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.about-section ul {
+  padding-left: 20px;
+  color: #555;
+}
+
+.about-section li {
+  margin-bottom: 6px;
+}

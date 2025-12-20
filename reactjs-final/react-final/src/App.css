@@ -1,14 +1,12 @@
-/* App.css — minimal, non-conflicting */
-
-/* Basic reset (kept minimal) */
+/* 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 html, body { height: 100%; }
 
-/* Use index.css for body/background & navbar. Do not set body background here. */
+
 body { font-family: inherit; }
 
-/* Home page wrapper (keeps styling consistent with index.css card utilities) */
+
 .home {
   padding: 30px;
   max-width: 1200px;
@@ -22,7 +20,6 @@ body { font-family: inherit; }
   box-shadow: var(--organic-shadow);
   color: var(--green-dark);
 }
-
-/* Small utility tweaks for legacy components that relied on global product-list classes.
-   Prefer using scoped classes in Veg.css/NonVeg.css for product cards. */
-.product-list { list-style: none; padding: 0; margin: 0; }
+.product-list { 
+  list-style: none; padding: 0; margin: 0; 
+} */

@@ -29,21 +29,20 @@ function App() {
 
   return (
     <div className="App">
-      <div className="container-fluid">
-        <header className="bg-primary text-white py-3 mb-4">
-          <div className="container">
-            <h1 className="h3 mb-0">Product Management System</h1>
-          </div>
-        </header>
-        <main>
-          <ProductForm onProductSaved={handleProductSaved} />
-          <ProductTable
-            products={products}
-            onProductDeleted={handleProductDeleted}
-            onRefresh={fetchProducts}
-          />
-        </main>
-      </div>
+      {/* Full-width header banner */}
+      <header className="bg-primary text-white py-3">
+        <h1 className="h3 mb-0">Product Management System</h1>
+      </header>
+      
+      
+      <main>
+        <ProductForm onProductSaved={handleProductSaved} />
+        <ProductTable
+          products={products}
+          onProductDeleted={handleProductDeleted}
+          onRefresh={fetchProducts}
+        />
+      </main>
     </div>
   );
 }

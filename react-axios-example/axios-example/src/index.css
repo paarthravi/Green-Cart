@@ -2,67 +2,75 @@
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
-
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
   background-color: #242424;
-
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
+  
 }
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
   min-width: 320px;
   min-height: 100vh;
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+/* App wrapper */
+.App {
+  width: 100%;
+  min-height: 100vh;
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+/* Header: full width, centered text */
+.App header {
+  width: 100%;
+  background: #0d6efd !important;
+  padding: 16px 0;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
+.App header .container {
+  max-width: 100%;
+}
+
+.App header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  text-align: center;
+  color: #fff;
+}
+
+/* Main area: two equal cards side by side */
+.App main {
+  display: flex;
+  justify-content: center;   /* center the two cards in page */
+  align-items: flex-start;
+  gap: 24px;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* Make ProductForm & ProductTable behave like equal-width cards */
+.App main > * {
+  flex: 1 1 0;          /* equal share of row */
+  max-width: 600px;     /* optional: prevent from becoming too wide */
+}
+
+/* If your inner components use Bootstrap container classes,
+   remove extra horizontal padding so card widths look similar */
+.App main .container {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Stack on mobile */
+@media (max-width: 768px) {
+  .App main {
+    flex-direction: column;
   }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
+  .App main > * {
+    max-width: 100%;
   }
 }
